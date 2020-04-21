@@ -13,6 +13,7 @@ Previous semester's mission statement: Investigate the effluent humic acid (aka.
 - Justin Conneely: jtc284@cornell.edu
 
 ### Reports & Presentations
+Due to the suspension of on-campus classes in Spring 2020, the subteam did not complete a final report or presentation.
 
 ## Fall 2019 
 ### Members
