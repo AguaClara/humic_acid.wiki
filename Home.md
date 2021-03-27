@@ -11,8 +11,6 @@ Previous semester's mission statement: Investigate the effluent humic acid (aka.
 ### Research Advisor
 - Ada Lian: al894@cornell.edu
 
-### Reports & Presentations
-Due to the suspension of on-campus classes in Spring 2020, the subteam did not complete a final report or presentation.
 
 ## Spring 2020
 ### Members
@@ -22,6 +20,8 @@ Due to the suspension of on-campus classes in Spring 2020, the subteam did not c
 - Carolyn Wang: jw2376@cornell.edu, 607-262-2638
 ### Research Advisor
 - Justin Conneely: jtc284@cornell.edu
+### Reports & Presentations
+Due to the suspension of on-campus classes in Spring 2020, the subteam did not complete a final report or presentation.
 
 ## Fall 2019 
 ### Members
