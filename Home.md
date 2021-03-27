@@ -2,8 +2,8 @@ On the Humic Acid Removal subteam, we are investigating the optimal PACl dosage 
 
 Previous semester's mission statement: Investigate the effluent humic acid (aka. HA) concentrations with coagulant dosages increase for certain HA influent concentrations using a spectrophotometer and turbidimeter. Design experiments to compare HA effluent concentration trends for different HA influent concentrations.
 
-##Spring 2020 
-###Members
+## Spring 2020 
+### Members
 - Malini Balachandran: mvb37@cornell.edu
 - Joseph Nocua: jsn74@cornell.edu
 - Kaleigh Soucy: krs258@cornell.edu, 860-681-9131
@@ -14,13 +14,13 @@ Previous semester's mission statement: Investigate the effluent humic acid (aka.
 ### Reports & Presentations
 Due to the suspension of on-campus classes in Spring 2020, the subteam did not complete a final report or presentation.
 
-##Spring 2020
-###Members
+## Spring 2020
+### Members
 - Thomas Bradford: tsb49@cornell.edu, 781-670-6583
 - Bridget Childs: bac258@cornell.edu, 707-591-5051
 - Matt Lee:  mbl222@cornell.edu
 - Carolyn Wang: jw2376@cornell.edu, 607-262-2638
-###Research Advisor
+### Research Advisor
 - Justin Conneely: jtc284@cornell.edu
 
 ## Fall 2019 
