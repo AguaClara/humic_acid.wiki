@@ -6,7 +6,7 @@ Previous semester's mission statement: Investigate the effluent humic acid (aka.
 ### Members
 - Malini Balachandran: mvb37@cornell.edu
 - Joseph Nocua: jsn74@cornell.edu
-- Kaleigh Soucy: krs258@cornell.edu, 860-681-9131
+- Kaleigh Soucy: krs258@cornell.edu
 
 ### Research Advisor
 - Ada Lian: al894@cornell.edu
