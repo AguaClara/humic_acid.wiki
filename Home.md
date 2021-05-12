@@ -13,7 +13,7 @@ Previous semester's mission statement: Investigate the effluent humic acid (aka.
 
 ### Reports and Presentations
 - Report 1
-- Report 2
+- [Report 2](https://github.com/AguaClara/humic_acid/blob/master/Spring%202021/Humic_Acid_Spring2021_Report2.ipynb)
 - Final Report
 - Symposium
 - Final Presentation
