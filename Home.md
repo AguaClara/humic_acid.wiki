@@ -12,10 +12,9 @@ Previous semester's mission statement: Investigate the effluent humic acid (aka.
 - Ada Lian: al894@cornell.edu
 
 ### Reports and Presentations
-- Report 1
 - [Report 2](https://github.com/AguaClara/humic_acid/blob/master/Spring%202021/Humic_Acid_Spring2021_Report2.ipynb)
 - [Final Report](https://github.com/AguaClara/humic_acid/blob/master/Spring%202021/Humic_Acid_Spring2021_FinalReport.ipynb)
-- Symposium
+- [Symposium](https://github.com/AguaClara/humic_acid/blob/master/Spring%202021/Symposium%20Spring%202021.pptx)
 - Final Presentation
 
 ## Spring 2020
