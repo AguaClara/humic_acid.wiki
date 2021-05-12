@@ -11,6 +11,12 @@ Previous semester's mission statement: Investigate the effluent humic acid (aka.
 ### Research Advisor
 - Ada Lian: al894@cornell.edu
 
+###Reports and Presentations
+-Report 1
+-Report 2
+-Final Report
+-Symposium
+-Final Presentation
 
 ## Spring 2020
 ### Members
